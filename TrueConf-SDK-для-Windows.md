@@ -1,4 +1,3 @@
-# TrueConf SDK для Windows
 * Начало
     *  [[Установка|ru_begin_istall]]
     *  "Минимальное" приложение
