@@ -1,4 +1,4 @@
-**Before use** TrueConf SDK, please make sure that the SDK option is enabled in your TrueConf Server license.
+**Before use** TrueConf SDK, please make sure that the _SDK option_ is enabled in your TrueConf Server license.
 
 # Contents
 
