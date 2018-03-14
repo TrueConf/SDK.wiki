@@ -4,3 +4,9 @@
 
 ## Error Handling
 * [[Login Error Codes|Login-Error-Codes]]
+
+***
+
+## Other Languages
+* [[English|wiki]]
+* [[Русский|Русский]]
