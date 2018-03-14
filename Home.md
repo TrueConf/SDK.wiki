@@ -1,2 +1,2 @@
 # Contents
-[[Login error codes|LoginErrorCodes]]
+[[Login error codes|Login-Error-Codes]]
