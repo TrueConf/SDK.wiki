@@ -8,4 +8,4 @@
 ***
 
 ## Other Languages
-* [[Русский|Русский]]
+* [[Русский|TrueConf SDK для Windows]]
