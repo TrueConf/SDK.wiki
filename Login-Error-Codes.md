@@ -1,4 +1,4 @@
-enum VS_UserLoggedin_Result {
+# enum VS_UserLoggedin_Result
 
     USER_LOGGEDIN_OK, // 0 - login successful, otherwise error code
 
@@ -22,4 +22,3 @@ enum VS_UserLoggedin_Result {
 
     USER_PASSWORD_EXPIRED = 65213    // user password expired
 
-}; 
