@@ -1,0 +1,1 @@
+[[Function Reference|https://developers.trueconf.com/sdk/windows/]]
